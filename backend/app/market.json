@@ -1,0 +1,23 @@
+{
+  "brand": "Maya AI Property Assistant",
+  "agency": "Palm Key Properties",
+  "sample_details_hint": "Please use sample details",
+  "country": "UAE",
+  "city": "Dubai",
+  "language": "en",
+  "currency": "AED",
+  "rent_period": "yearly",
+  "size_unit": "sq ft",
+  "viewing_word": "viewing",
+  "utc_offset_hours": 4,
+  "viewing_times": ["09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"],
+  "viewing_days_ahead": 60,
+  "areas": ["Dubai Marina", "JVC", "Business Bay", "Downtown"],
+  "property_types": ["Apartment", "Villa", "Townhouse", "Studio"],
+  "listing_types": ["rent", "sale"],
+  "faq": {
+    "contacting an agent": "Use the contact form on this website. This is a demo, so no real agent is contacted.",
+    "documents required": "This demo has no verified document checklist. An agent would confirm the documents.",
+    "viewings": "Use Request a viewing on a property page. A saved request is not a confirmed booking."
+  }
+}

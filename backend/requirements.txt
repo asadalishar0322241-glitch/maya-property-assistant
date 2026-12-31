@@ -1,0 +1,4 @@
+# Local development and tests. Vercel installs only ../requirements.txt
+-r ../requirements.txt
+uvicorn
+pytest
